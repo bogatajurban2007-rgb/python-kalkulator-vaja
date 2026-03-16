@@ -12,6 +12,9 @@ def deli(a, b):
         return "Napaka: Deljenje z nič ni mogoče!"
     return a / b
 
+def potenciraj(a, b):
+    return a ** b
+
 print("Pozdrav! Mini kalkulator")
 print("1 = seštevanje")
 print("2 = odštevanje")
@@ -36,5 +39,11 @@ elif izbira == "4":
     x = float(input("Prvo število: "))
     y = float(input("Drugo število: "))
     print(f"Rezultat: {deli(x, y)}")
+
+elif izbira == "5":
+    x = float(input("Osnova: "))
+    y = float(input("Eksponent: "))
+    print(f"Rezultat: {potenciraj(x, y)}")
+    
 else:
     print("Neveljavna izbira!")

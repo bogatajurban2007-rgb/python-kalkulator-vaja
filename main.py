@@ -4,6 +4,9 @@ def sestej(a, b):
 def odstej(a, b):
     return a - b
 
+def mnozi(a, b):
+    return a * b
+
 print("Pozdrav! Mini kalkulator")
 print("1 = seštevanje")
 print("2 = odštevanje")
@@ -18,5 +21,10 @@ elif izbira == "2":
     x = float(input("Prvo število: "))
     y = float(input("Drugo število: "))
     print(f"Rezultat: {odstej(x, y)}")
+
+elif izbira == "3":
+    x = float(input("Prvo število: "))
+    y = float(input("Drugo število: "))
+    print(f"Rezultat: {mnozi(x, y)}")
 else:
     print("Neveljavna izbira!")

@@ -7,6 +7,11 @@ def odstej(a, b):
 def mnozi(a, b):
     return a * b
 
+def deli(a, b):
+    if b == 0:
+        return "Napaka: Deljenje z nič ni mogoče!"
+    return a / b
+
 print("Pozdrav! Mini kalkulator")
 print("1 = seštevanje")
 print("2 = odštevanje")
@@ -26,5 +31,10 @@ elif izbira == "3":
     x = float(input("Prvo število: "))
     y = float(input("Drugo število: "))
     print(f"Rezultat: {mnozi(x, y)}")
+
+elif izbira == "4":
+    x = float(input("Prvo število: "))
+    y = float(input("Drugo število: "))
+    print(f"Rezultat: {deli(x, y)}")
 else:
     print("Neveljavna izbira!")
